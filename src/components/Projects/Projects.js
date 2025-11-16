@@ -5,15 +5,15 @@ import Particle from "../Particle";
 import NQueens from "../../Assets/Projects/N-Queens.png";
 import Todo from "../../Assets/Projects/Todo.png";
 import randomPassImg from "../../Assets/Projects/randomPassImg.png";
-import WeatherApp from "../../Assets/Projects/WeatherApp.png";
+import Google_Calendar from "../../Assets/Projects/Google_Calendar.png";
 import Company from "../../Assets/Projects/Company.png";
-// import ImaginIQAI from "../../Assets/Projects/ImaginIQ-AI.png";
+import Portfolio from "../../Assets/Projects/Portfolio.png";
  import PizzaBillImage from  "../../Assets/Projects/Pizza_Bill_Generator.png";
 
-
-import Shortify from "../../Assets/Projects/Shortify.png";
 import HeadlinesHub from "../../Assets/Projects/HeadlinesHub.png";
-import subdub from "../../Assets/Projects/SUBDub.png";
+import Shortify from "../../Assets/Projects/Shortify.png";
+
+// import subdub from "../../Assets/Projects/SUBDub.png";
 
 function Projects() {
   return (
@@ -49,6 +49,49 @@ function Projects() {
           </Col>
           <Col md={4} className="project-card">
             <ProjectCard
+              imgPath={Portfolio}
+              isBlog={false}
+              title="Portfolio "
+              description="This is my interactive portfolio website — a clean and engaging space that showcases my skills, projects, experience, and everything about me. Explore the sections and get to know my work in a fun and simple way!​"
+              ghLink="https://github.com/ishitagarg28/Portfolio"
+              demoLink="portfolio-delta-bice-89.vercel.app"
+            />
+          </Col>
+             <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={HeadlinesHub}
+              isBlog={false}
+              title="HeadlinesHub"
+              description="HeadlinesHub is a React-based news application that delivers the latest top headlines and breaking news from the United States and around the world. Built using modern web technologies, the app provides users with a clean and responsive interface to stay informed with up-to-the-minute news."
+              ghLink="https://github.com/ishitagarg28/HeadLinesHub"
+              demoLink="https://drive.google.com/file/d/19x9jSLWi7zhXMsn84rD7FIgalKsOyTmv/view?usp=drive_link"
+            />
+          </Col>
+           <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={NQueens}
+              isBlog={false}
+              title="N-Queens Visualiser"
+              description="Created a visual tool using HTML, CSS, and JavaScript to illustrate the N-Queens problem, showcasing solutions for different sizes of chessboards and demonstrating the use of recursion and backtracking algorithms in real-time."
+              ghLink="https://github.com/ishitagarg28/N-Queens_Visulaiser.git"
+              demoLink="https://ishitagarg28.github.io/N-Queens_Visulaiser/"
+            />
+          </Col>
+          <Col md={4} className="project-card">
+            <ProjectCard
+              imgPath={Google_Calendar}
+              isBlog={false}
+              title="Google_Calendar"
+              description="A clean and interactive calendar app built using TypeScript, featuring event creation, editing, and smooth navigation between days, weeks, and months. Designed to closely mimic the Google Calendar experience with a simple and responsive UI."
+              ghLink="https://github.com/ishitagarg28/Google_Calendar_Clone"
+              demoLink="https://github.com/ishitagarg28/Google_Calendar_Clone"
+            />
+          </Col>
+
+  
+  
+          <Col md={4} className="project-card">
+            <ProjectCard
               imgPath={randomPassImg}
               isBlog={false}
               title="RANDOM PASSWORD GENERATOR"
@@ -81,16 +124,7 @@ function Projects() {
             />
           </Col> */}
 
-          {/* <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={HeadlinesHub}
-              isBlog={false}
-              title="HeadlinesHub"
-              description="HeadlinesHub is a React-based news application that delivers the latest top headlines and breaking news from the United States and around the world. Built using modern web technologies, the app provides users with a clean and responsive interface to stay informed with up-to-the-minute news."
-              ghLink="https://github.com/Akarsh2012/HeadlinesHub"
-              demoLink=" https://drive.google.com/file/d/19NZa726rbiizM1Yl9K_dU7kNQUfoy3jm/view?usp=drive_link"
-            />
-          </Col> */}
+       
 
           {/* <Col md={4} className="project-card">
             <ProjectCard
@@ -116,17 +150,7 @@ function Projects() {
             />
           </Col> */}
 
-          <Col md={4} className="project-card">
-            <ProjectCard
-              imgPath={NQueens}
-              isBlog={false}
-              title="N-Queens Visualiser"
-              description="Created a visual tool using HTML, CSS, and JavaScript to illustrate the N-Queens problem, showcasing solutions for different sizes of chessboards and demonstrating the use of recursion and backtracking algorithms in real-time."
-              ghLink="https://github.com/ishitagarg28/N-Queens_Visulaiser.git"
-              demoLink="https://ishitagarg28.github.io/N-Queens_Visulaiser/"
-            />
-          </Col>
-
+         
           {/* <Col md={4} className="project-card">
             <ProjectCard
               imgPath={Company}
